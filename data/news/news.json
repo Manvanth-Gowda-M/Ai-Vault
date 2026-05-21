@@ -1,0 +1,80 @@
+[
+  {
+    "id": "1",
+    "title": "Best Free AI Video Tools in 2026",
+    "slug": "best-free-ai-video-tools-2026",
+    "excerpt": "Discover the top free AI video generation and editing tools available in 2026, from Runway to Kling AI.",
+    "category": "Roundup",
+    "tags": ["video AI", "free tools", "2026", "roundup"],
+    "image": "/images/news/ai-video-tools.jpg",
+    "author": "AIVault Team",
+    "publishedAt": "2026-05-18",
+    "readTime": 8,
+    "isFeatured": true
+  },
+  {
+    "id": "2",
+    "title": "OpenAI Releases GPT-5: Everything You Need to Know",
+    "slug": "openai-gpt5-release",
+    "excerpt": "OpenAI's latest flagship model GPT-5 brings unprecedented reasoning capabilities and multimodal understanding.",
+    "category": "News",
+    "tags": ["openai", "gpt-5", "llm", "release"],
+    "image": "/images/news/gpt5.jpg",
+    "author": "AIVault Team",
+    "publishedAt": "2026-05-15",
+    "readTime": 5,
+    "isFeatured": true
+  },
+  {
+    "id": "3",
+    "title": "Top AI Tools for Students in 2026",
+    "slug": "top-ai-tools-students-2026",
+    "excerpt": "From research assistants to essay helpers, these AI tools are transforming how students learn and work.",
+    "category": "Guide",
+    "tags": ["education", "students", "productivity", "guide"],
+    "image": "/images/news/ai-students.jpg",
+    "author": "AIVault Team",
+    "publishedAt": "2026-05-12",
+    "readTime": 10,
+    "isFeatured": false
+  },
+  {
+    "id": "4",
+    "title": "Midjourney V7 Features: What's New",
+    "slug": "midjourney-v7-features",
+    "excerpt": "Midjourney's latest version brings photorealistic quality, better text rendering, and new style controls.",
+    "category": "News",
+    "tags": ["midjourney", "image generation", "update", "features"],
+    "image": "/images/news/midjourney-v7.jpg",
+    "author": "AIVault Team",
+    "publishedAt": "2026-05-10",
+    "readTime": 6,
+    "isFeatured": false
+  },
+  {
+    "id": "5",
+    "title": "AI vs Human: The Creative Industry in 2026",
+    "slug": "ai-vs-human-creative-industry-2026",
+    "excerpt": "How AI tools are reshaping creative industries and what it means for designers, writers, and artists.",
+    "category": "Analysis",
+    "tags": ["creative", "industry", "future", "analysis"],
+    "image": "/images/news/ai-creative.jpg",
+    "author": "AIVault Team",
+    "publishedAt": "2026-05-08",
+    "readTime": 12,
+    "isFeatured": true
+  },
+  {
+    "id": "6",
+    "title": "Claude 4 vs GPT-5: The Ultimate Comparison",
+    "slug": "claude-4-vs-gpt5-comparison",
+    "excerpt": "A detailed head-to-head comparison of Anthropic's Claude 4 and OpenAI's GPT-5 across key benchmarks.",
+    "category": "Comparison",
+    "tags": ["claude", "gpt-5", "comparison", "llm", "benchmark"],
+    "image": "/images/news/claude-vs-gpt.jpg",
+    "author": "AIVault Team",
+    "publishedAt": "2026-05-05",
+    "readTime": 15,
+    "isFeatured": false
+  }
+]

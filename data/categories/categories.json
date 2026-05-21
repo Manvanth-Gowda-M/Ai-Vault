@@ -1,0 +1,16 @@
+[
+  { "id": "1", "name": "Chatbots", "slug": "chatbots", "icon": "MessageSquare", "description": "AI-powered conversational assistants", "count": 48, "color": "#6366f1" },
+  { "id": "2", "name": "Image Generation", "slug": "image-generation", "icon": "Image", "description": "Create stunning visuals from text", "count": 62, "color": "#8b5cf6" },
+  { "id": "3", "name": "Video AI", "slug": "video-ai", "icon": "Video", "description": "Generate and edit videos with AI", "count": 31, "color": "#ec4899" },
+  { "id": "4", "name": "Voice AI", "slug": "voice-ai", "icon": "Mic", "description": "Text-to-speech and voice cloning", "count": 24, "color": "#f59e0b" },
+  { "id": "5", "name": "Coding AI", "slug": "coding-ai", "icon": "Code2", "description": "AI-powered development tools", "count": 39, "color": "#10b981" },
+  { "id": "6", "name": "AI Agents", "slug": "ai-agents", "icon": "Bot", "description": "Autonomous AI task executors", "count": 18, "color": "#3b82f6" },
+  { "id": "7", "name": "Productivity", "slug": "productivity", "icon": "Zap", "description": "Boost your workflow with AI", "count": 55, "color": "#f97316" },
+  { "id": "8", "name": "Marketing", "slug": "marketing", "icon": "TrendingUp", "description": "AI tools for marketers", "count": 43, "color": "#ef4444" },
+  { "id": "9", "name": "Design", "slug": "design", "icon": "Palette", "description": "AI-powered design tools", "count": 37, "color": "#a855f7" },
+  { "id": "10", "name": "Research", "slug": "research", "icon": "Search", "description": "AI research and analysis tools", "count": 29, "color": "#06b6d4" },
+  { "id": "11", "name": "Music AI", "slug": "music-ai", "icon": "Music", "description": "Generate and compose music with AI", "count": 16, "color": "#84cc16" },
+  { "id": "12", "name": "Automation", "slug": "automation", "icon": "Settings", "description": "Automate workflows with AI", "count": 33, "color": "#64748b" },
+  { "id": "13", "name": "Education", "slug": "education", "icon": "GraduationCap", "description": "AI-powered learning tools", "count": 27, "color": "#0ea5e9" },
+  { "id": "14", "name": "3D AI", "slug": "3d-ai", "icon": "Box", "description": "3D generation and modeling", "count": 12, "color": "#d946ef" }
+]
